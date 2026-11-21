@@ -1,54 +1,20 @@
-//! SigmaOS neoasknot component
+//! SigmaOS neoasknot component.
+//!
+//! Rust implementation of `archlinux/neoasknot`: the contribution landing
+//! page for Arch Linux — a SvelteKit static site organized as a link
+//! directory (`content/Arch_Linux/tree/children/<category>/<entry>.yaml`).
+//!
+//! Each YAML file lists `children:` entries with `name`, `description`,
+//! `href`. This port implements the content model: tree scanning, entry
+//! parsing, and path→entry lookup.
+
 #![forbid(unsafe_code)]
 #![warn(missing_docs)]
 
-use thiserror::Error;
+pub mod entry;
+pub mod error;
+pub mod tree;
 
-/// Error types for this component.
-#[derive(Debug, Error)]
-pub enum ComponentError {
-    /// Not initialised.
-    #[error("component not initialised")]
-    NotInitialised,
-    /// Unsupported operation.
-    #[error("unsupported: {0}")]
-    Unsupported(&'static str),
-}
-
-/// Result alias.
-pub type ComponentResult<T> = Result<T, ComponentError>;
-
-/// Component handle.
-#[derive(Debug, Default, Clone)]
-pub struct Component { initialised: bool }
-
-impl Component {
-    /// Create uninitialised component.
-    pub fn new() -> Self { Self::default() }
-    /// Initialise.
-    pub fn init(&mut self) -> ComponentResult<()> { self.initialised = true; Ok(()) }
-    /// Is ready?
-    pub fn is_ready(&self) -> bool { self.initialised }
-    /// Run.
-    pub fn run(&self) -> ComponentResult<()> {
-        if !self.initialised { return Err(ComponentError::NotInitialised); }
-        Ok(())
-    }
-    /// Reset.
-    pub fn reset(&mut self) { self.initialised = false; }
-}
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-    #[test]
-    fn test_new_not_ready() { assert!(!Component::new().is_ready()); }
-    #[test]
-    fn test_init_ok() { let mut c = Component::new(); c.init().unwrap(); assert!(c.is_ready()); }
-    #[test]
-    fn test_run_before_init_err() { assert!(Component::new().run().is_err()); }
-    #[test]
-    fn test_run_after_init_ok() { let mut c = Component::new(); c.init().unwrap(); assert!(c.run().is_ok()); }
-    #[test]
-    fn test_reset() { let mut c = Component::new(); c.init().unwrap(); c.reset(); assert!(!c.is_ready()); }
-}
+pub use entry::{LinkEntry, parse_entries};
+pub use error::AsknotError;
+pub use tree::{LinkTree, TreeNode, scan_tree};
