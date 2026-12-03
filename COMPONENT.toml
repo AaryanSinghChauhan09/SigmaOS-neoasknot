@@ -3,7 +3,7 @@ name = "SigmaOS-neoasknot"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS neoasknot component (Arch Linux inspired)"
+description = "SigmaOS neoasknot component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/neoasknot"]
 
 [contract]

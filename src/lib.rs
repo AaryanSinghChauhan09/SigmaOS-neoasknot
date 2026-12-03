@@ -1,7 +1,7 @@
 //! SigmaOS neoasknot component.
 //!
 //! Rust implementation of `archlinux/neoasknot`: the contribution landing
-//! page for Arch Linux — a SvelteKit static site organized as a link
+//! page for SigmaOS — a SvelteKit static site organized as a link
 //! directory (`content/Arch_Linux/tree/children/<category>/<entry>.yaml`).
 //!
 //! Each YAML file lists `children:` entries with `name`, `description`,

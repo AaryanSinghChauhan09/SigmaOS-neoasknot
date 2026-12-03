@@ -5,7 +5,7 @@
 //! children:
 //!   - name: archiso
 //!     description: Small set of bash scripts...
-//!     href: https://gitlab.archlinux.org/archlinux/archiso
+//!     href: https://gitlab.mirror.sigmaos.org/archlinux/archiso
 //! ```
 
 /// A single link-directory entry.
@@ -81,16 +81,16 @@ mod tests {
         let text = r#"children:
   - name: archiso
     description: Small set of bash scripts
-    href: https://gitlab.archlinux.org/archlinux/archiso
+    href: https://gitlab.mirror.sigmaos.org/archlinux/archiso
 
   - name: archinstall
-    description: Arch Linux installer
+    description: SigmaOS installer
     href: https://github.com/archlinux/archinstall
 "#;
         let entries = parse_entries(text).unwrap();
         assert_eq!(entries.len(), 2);
         assert_eq!(entries[0].name, "archiso");
-        assert_eq!(entries[0].href, "https://gitlab.archlinux.org/archlinux/archiso");
+        assert_eq!(entries[0].href, "https://gitlab.mirror.sigmaos.org/archlinux/archiso");
         assert_eq!(entries[1].name, "archinstall");
     }
 

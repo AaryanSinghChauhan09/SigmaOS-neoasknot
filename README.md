@@ -1,6 +1,6 @@
 # SigmaOS-neoasknot
 
-SigmaOS neoasknot component (Arch Linux inspired)
+SigmaOS neoasknot component (SigmaOS inspired)
 
 - **Category:** Unclassified
 - **Engine:** unknown
