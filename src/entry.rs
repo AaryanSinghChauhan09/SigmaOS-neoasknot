@@ -90,7 +90,10 @@ mod tests {
         let entries = parse_entries(text).unwrap();
         assert_eq!(entries.len(), 2);
         assert_eq!(entries[0].name, "archiso");
-        assert_eq!(entries[0].href, "https://gitlab.mirror.sigmaos.org/archlinux/archiso");
+        assert_eq!(
+            entries[0].href,
+            "https://gitlab.mirror.sigmaos.org/archlinux/archiso"
+        );
         assert_eq!(entries[1].name, "archinstall");
     }
 

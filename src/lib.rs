@@ -15,6 +15,6 @@ pub mod entry;
 pub mod error;
 pub mod tree;
 
-pub use entry::{LinkEntry, parse_entries};
+pub use entry::{parse_entries, LinkEntry};
 pub use error::AsknotError;
-pub use tree::{LinkTree, TreeNode, scan_tree};
+pub use tree::{scan_tree, LinkTree, TreeNode};

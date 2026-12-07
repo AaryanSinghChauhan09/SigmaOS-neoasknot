@@ -7,7 +7,7 @@
 use std::collections::BTreeMap;
 use std::path::Path;
 
-use crate::entry::{LinkEntry, parse_entries};
+use crate::entry::{parse_entries, LinkEntry};
 use crate::AsknotError;
 
 /// A tree node: directory path → entries.

@@ -15,7 +15,11 @@ fn test_tree_search_and_get() {
     let dir = tempfile::tempdir().unwrap();
     let g = dir.path().join("Arch_Linux/tree/children/coding");
     std::fs::create_dir_all(&g).unwrap();
-    std::fs::write(g.join("Bash.yaml"), "children:\n  - name: bash\n    description: GNU shell\n    href: https://gnu.org\n").unwrap();
+    std::fs::write(
+        g.join("Bash.yaml"),
+        "children:\n  - name: bash\n    description: GNU shell\n    href: https://gnu.org\n",
+    )
+    .unwrap();
     let tree = scan_tree(dir.path()).unwrap();
     assert_eq!(tree.search("shell").len(), 1);
     assert!(tree.get("Arch_Linux/coding").is_some());
