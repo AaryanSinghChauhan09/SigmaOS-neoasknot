@@ -1,6 +1,6 @@
 ---
 name: sigmaos-neoasknot-maintenance
-description: Maintain SigmaOS-neoasknot (system): SigmaOS neoasknot component (SigmaOS inspired)
+description: "Maintain SigmaOS-neoasknot (system): SigmaOS neoasknot component (SigmaOS inspired)"
 ---
 
 # SigmaOS-neoasknot Maintenance & Parity Skill
