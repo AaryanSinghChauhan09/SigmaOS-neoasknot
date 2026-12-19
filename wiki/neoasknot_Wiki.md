@@ -1,47 +1,32 @@
 # SigmaOS-neoasknot Component Wiki
 
-## Overview
-SigmaOS-neoasknot provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS neoasknot component (SigmaOS inspired)
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-neoasknot Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-neoasknot Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-neoasknot Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-neoasknot APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-neoasknot extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-neoasknot follows a SigmaOS-neoasknot pattern:
-- **SigmaOS-neoasknot Core**: Provides SigmaOS-neoasknot support, SigmaOS-neoasknot management, and SigmaOS-neoasknot tracking
-- **Management**: Supports SigmaOS-neoasknot management, SigmaOS-neoasknot configuration, and SigmaOS-neoasknot lifecycle
-- **Tracking**: Supports SigmaOS-neoasknot status, SigmaOS-neoasknot tracking, and SigmaOS-neoasknot lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-neoasknot configurations or unsupported SigmaOS-neoasknot types
+- **Provides:** link-tree, entry-parse, content-search
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-neoasknot by given configuration
-- Register a SigmaOS-neoasknot by given name
-- Get SigmaOS-neoasknot status and SigmaOS-neoasknot availability
-- Track SigmaOS-neoasknot management and SigmaOS-neoasknot tracking
-- Error types for SigmaOS-neoasknot failure scenarios or unsupported SigmaOS-neoasknot types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-neoasknot configuration
-2. **Act**: Execute the code under test (SigmaOS-neoasknot init, SigmaOS-neoasknot management)
-3. **Assert**: Verify the expected SigmaOS-neoasknot results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-neoasknot initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-neoasknot failure scenarios
-- Unit tests provided for SigmaOS-neoasknot management and configuration
-- Integration tests for full SigmaOS-neoasknot system with actual SigmaOS-neoasknot integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-neoasknot types
-- Expand SigmaOS-neoasknot capabilities (SigmaOS-neoasknot features, SigmaOS-neoasknot configurations, SigmaOS-neoasknot tracking)
-- Add lifecycle features (SigmaOS-neoasknot tracking, SigmaOS-neoasknot lifecycle, SigmaOS-neoasknot propagation)
-- Create integration tests with actual SigmaOS-neoasknot systems and SigmaOS-neoasknot integration
-- Implement SigmaOS-neoasknot persistence and SigmaOS-neoasknot state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-neoasknot-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
