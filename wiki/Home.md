@@ -1,6 +1,6 @@
 # SigmaOS-neoasknot
 
-SigmaOS neoasknot component (SigmaOS inspired)
+Error types for the neoasknot component.
 
 ## Overview
 
