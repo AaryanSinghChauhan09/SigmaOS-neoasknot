@@ -3,7 +3,7 @@ name = "SigmaOS-neoasknot"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Error types for the neoasknot component"
+description = "Rust implementation of `archlinux/neoasknot`: the contribution landing"
 upstream = ["https://github.com/archlinux/neoasknot"]
 
 [contract]

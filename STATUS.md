@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS neoasknot component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/neoasknot`: the contribution landing
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-neoasknot` · Version `0.1.0` · Kind `unknown` · Category `Unclassified`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
