@@ -3,7 +3,7 @@ name = "SigmaOS-neoasknot"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS neoasknot component"
+description = "Rust implementation of `archlinux/neoasknot`: the contribution landing"
 
 [lib]
 name = "neoasknot"
