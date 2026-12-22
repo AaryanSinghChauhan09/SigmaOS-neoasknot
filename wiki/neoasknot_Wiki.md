@@ -4,7 +4,7 @@ SigmaOS neoasknot component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** link-tree, entry-parse, content-search
+- **Provides:** `link-tree`, `entry-parse`, `content-search`
 - **Maturity:** Implemented
 - **Language:** rust
 
