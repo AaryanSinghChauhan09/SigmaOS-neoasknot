@@ -1,6 +1,6 @@
 # SigmaOS-neoasknot
 
-- **Description:** Error types for the neoasknot component
+- **Description:** Rust implementation of `archlinux/neoasknot`: the contribution landing
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 5 source file(s), ~330 non-empty LOC
 - **Tests:** `tests/` present
